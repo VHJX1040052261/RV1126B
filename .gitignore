@@ -1,0 +1,34 @@
+# 超大 SDK 源码树（18GB+，通过官方渠道获取）
+_organized/04_SDK源码与工具链/rv1126b_linux6.1_release/
+
+# 原始压缩包归档（39GB+，太大）
+_organized/06_原始压缩包/
+
+# 超大源码包（各 >100MB，超出 GitHub 限制）
+_organized/01_资料/源码包/Filesystem/image/
+_organized/01_资料/源码包/Filesystem/src/
+_organized/01_资料/源码包/Kernel/src/
+_organized/01_资料/源码包/Kernel/image/linux-6.1.141-v1.0-g729450f/boot-fephy.img
+_organized/01_资料/源码包/Kernel/image/linux-6.1.141-v1.0-g729450f/boot-mipi-lcd.img
+_organized/01_资料/源码包/LinuxSDK/dl.tar.gz
+_organized/01_资料/源码包/LinuxSDK/LinuxSDK-v1.0.tar.gz
+_organized/01_资料/源码包/LinuxSDK/rv1126-buildroot-2024.02-sysroot-v1.0.tar.gz
+_organized/01_资料/源码包/Toolchain/gcc-arm-10.3-2021.07-x86_64-aarch64-none-linux-gnu.tar.gz
+
+# Ubuntu 根文件系统产物（4GB+，通过脚本本地生成）
+_organized/07_Ubuntu根文件系统/output/
+_organized/07_Ubuntu根文件系统/download/
+_organized/07_Ubuntu根文件系统/work/
+
+# 构建日志（本地产物）
+_organized/02_Kernel内核/logs/
+_organized/03_U-Boot/logs/
+_organized/07_Ubuntu根文件系统/logs/
+build-logs/
+
+# 本地临时文件
+.hermes-bin/
+*.swp
+*.swo
+*~
+.DS_Store
